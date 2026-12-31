@@ -1,9 +1,9 @@
 {
- "version": "0.13.1",
+ "version": "0.14.0",
  "shell": 1,
  "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe",
  "exe": "TUNG Melee.exe",
- "news": "Mr. Pom's Rest takes stocks. Mr. Sword's specials flare up, and his counter is easy to see.",
+ "news": "New attack animations, ledge dash readout, wall techs, stomp hits behind",
  "packs": [
   {
    "file": "engine.zip",
@@ -12,8 +12,8 @@
   },
   {
    "file": "game.zip",
-   "sha256": "8aaa30be512a67cbb3faf837ec6ff6e396241f21f4167828de9acc859fdf464c",
-   "size": 13016529
+   "sha256": "ab285562f22d9f4ac57e61c3e9558e817357fb47e030bf091926237909a31c37",
+   "size": 13036766
   }
  ]
 }
