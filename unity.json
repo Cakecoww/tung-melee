@@ -1,9 +1,9 @@
 {
- "version": "0.12.1",
+ "version": "0.13.0",
  "shell": 1,
  "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe",
  "exe": "TUNG Melee.exe",
- "news": "The new version: 7 fighters, 6 stages, new looks, music and effects",
+ "news": "New throws, sounds and poses, smarter computers, a reworked Mr. Pom, and how you lost each stock",
  "packs": [
   {
    "file": "engine.zip",
@@ -12,8 +12,8 @@
   },
   {
    "file": "game.zip",
-   "sha256": "07d86ac06c18a2c160828d0ae6b681e714e224d84bf36aea4a1dcdcb1532fa1b",
-   "size": 12991236
+   "sha256": "2cea64d62d82483f230db3c43bec72fa3c36b6a99dc9746f584991429937be8b",
+   "size": 13014840
   }
  ]
 }
