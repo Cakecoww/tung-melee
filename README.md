@@ -18,4 +18,4 @@ One of you presses **Make a room** and sends the 8-letter code. The other types 
 
 GameCube controllers (through the usual adapter), Xbox and PlayStation controllers and the keyboard all work. New to this kind of game? Try **Tutorial** in the main menu.
 
-The other files here are what the game downloads when it updates. Credits are in [CREDITS.md](CREDITS.md). The old version is kept [here](https://github.com/cakecoww/tung-melee/tree/v0.7.3).
+The other files here are what the game downloads when it updates. Credits are in [CREDITS.md](CREDITS.md). The old version is kept [here](https://github.com/cakecoww/tung-melee/tree/aa1ad7f89e025d741c9cc09f10dcc1bcc242b9a0).
