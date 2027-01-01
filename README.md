@@ -8,7 +8,7 @@ A free platform fighter for Windows, made for fun. Seven fighters, seven stages.
 2. Windows may say "Windows protected your PC", because the file isn't signed. Choose **More info**, then **Run anyway**.
 3. The game keeps itself up to date from then on.
 
-**Already have the launcher?** It still works and still updates the game. This newer one is simpler and has a new look. To switch, download it and use it instead: your game, profiles and settings stay. An old shortcut on your desktop opens the old launcher, so you can delete that.
+**Already have the launcher?** It still works and still updates the game. This new one has a new look and, from now on, updates itself too, so it's the last one you need to download. To switch, use it instead of the old one: your game, profiles and settings stay. An old shortcut on your desktop opens the old launcher, so you can delete that.
 
 **Had version 0.7.3 or older?** Download it once more from the link above. After that, updates come by themselves again. If you want the old one gone, remove it first in Windows under Installed apps.
 
@@ -16,7 +16,7 @@ Setup not working? Get [the plain game](https://github.com/cakecoww/tung-melee/r
 
 ## Play your friends
 
-One of you presses **Make a room** and sends the 8-letter code. Everyone else types it in and presses **Join**. There are four kinds of room:
+In the game, pick **Online**. One of you presses **Make a room** and sends the 8-letter code. Everyone else types it in and presses **Join**. There are four kinds of room:
 
 - **One on one**
 - **Free for all**: up to four at once. Computers can fill the empty places.
