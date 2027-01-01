@@ -1,6 +1,6 @@
 # TUNG Melee
 
-A free platform fighter for Windows, made for fun. Seven fighters, six stages. Play the computer, or a friend online.
+A free platform fighter for Windows, made for fun. Seven fighters, seven stages. Play the computer, or your friends online.
 
 ## [Download the game](https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe)
 
@@ -12,9 +12,16 @@ A free platform fighter for Windows, made for fun. Seven fighters, six stages. P
 
 Setup not working? Get [the plain game](https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-without-launcher.zip), right-click it, choose **Extract All**, and open `TUNG Melee.exe` in the new folder. That copy doesn't update itself.
 
-## Play a friend
+## Play your friends
 
-One of you presses **Make a room** and sends the 8-letter code. The other types it in and presses **Join**. You both need the same version. You connect directly to each other, so each of you could see the other's internet address.
+One of you presses **Make a room** and sends the 8-letter code. Everyone else types it in and presses **Join**. There are four kinds of room:
+
+- **One on one**
+- **Free for all**: up to four at once. Computers can fill the empty places.
+- **King of the Hill**: up to 16 people. The winner stays on, the rest wait in line and watch.
+- **Competitive**: rock paper scissors, stage strikes and bans, best of 3 or 5.
+
+Everyone needs the same version. Everyone connects directly to whoever made the room, so that person and each guest could see each other's internet address.
 
 GameCube controllers (through the usual adapter), Xbox and PlayStation controllers and the keyboard all work. New to this kind of game? Try **Tutorial** in the main menu.
 

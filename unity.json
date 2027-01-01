@@ -1,9 +1,9 @@
 {
- "version": "0.17.1",
+ "version": "0.18.0",
  "shell": 2,
  "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe",
  "exe": "TUNG Melee.exe",
- "news": "Bluetooth pads, sound picker, volume sliders",
+ "news": "The big online update. Free for all, King of the Hill, Competitive",
  "packs": [
   {
    "file": "engine.zip",
@@ -12,8 +12,8 @@
   },
   {
    "file": "game.zip",
-   "sha256": "588298ccbbd9367a8bf24121f02a70b374ec3c9e44d916b0315f94397935e875",
-   "size": 13089118
+   "sha256": "18a1fa3c398ab9fb80f73752ad13d93b3305d39a913e853605e2777c77669b26",
+   "size": 13119742
   }
  ]
 }
