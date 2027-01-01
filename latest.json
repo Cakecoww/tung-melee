@@ -1,8 +1,8 @@
 {
- "version": "0.15.0",
+ "version": "0.15.1",
  "shell": 2,
  "file": "game.zip",
- "sha256": "0bf9d591e46ad6f847bf56392966c85f2188c5b0ed8cb3f0fdba80a20a8a2134",
- "size": 13057880,
+ "sha256": "f3204b8f95e74863169c2ae23f1b4a7e0829da124ee7b8b873cd4250c90ff44e",
+ "size": 13058179,
  "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe"
 }
