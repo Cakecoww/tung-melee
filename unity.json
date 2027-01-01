@@ -1,9 +1,9 @@
 {
- "version": "0.16.0",
- "shell": 1,
+ "version": "0.17.0",
+ "shell": 2,
  "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe",
  "exe": "TUNG Melee.exe",
- "news": "Profiles with your own name and color, faces for stocks, new robes for Mrs. Magic",
+ "news": "Own grabs for all, ice ball, launcher profiles",
  "packs": [
   {
    "file": "engine.zip",
@@ -12,8 +12,8 @@
   },
   {
    "file": "game.zip",
-   "sha256": "06be450394a3cefed5fbd4aa84c23852d6b37af717829a9306de106f8e27eae0",
-   "size": 13076584
+   "sha256": "1f445a86a80f3e9f36ab69435e49f67e65df45f8d1a1f208c9991ae290d88cc4",
+   "size": 13078881
   }
  ]
 }
