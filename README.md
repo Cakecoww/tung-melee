@@ -2,11 +2,13 @@
 
 A free platform fighter for Windows, made for fun. Seven fighters, seven stages. Play the computer, or your friends online.
 
-## [Download the game](https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe)
+## [Download the game](https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Launcher.exe)
 
-1. Run `TUNG-Melee-Setup.exe`. It's small: it fetches the game (about 40 MB), then **Play** lights up. It also puts a shortcut on your desktop.
+1. Put `TUNG-Melee-Launcher.exe` wherever you like and run it. It's small: it fetches the game (about 40 MB), then **Play** lights up. Keep it, because this is how you start the game. Want it on your desktop? Right-click it and choose **Send to**, then **Desktop (create shortcut)**.
 2. Windows may say "Windows protected your PC", because the file isn't signed. Choose **More info**, then **Run anyway**.
 3. The game keeps itself up to date from then on.
+
+**Already have the launcher?** It still works and still updates the game. This newer one is simpler and has a new look. To switch, download it and use it instead: your game, profiles and settings stay. An old shortcut on your desktop opens the old launcher, so you can delete that.
 
 **Had version 0.7.3 or older?** Download it once more from the link above. After that, updates come by themselves again. If you want the old one gone, remove it first in Windows under Installed apps.
 

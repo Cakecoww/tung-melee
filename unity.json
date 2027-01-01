@@ -1,7 +1,7 @@
 {
  "version": "0.19.0",
  "shell": 2,
- "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Setup.exe",
+ "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Launcher.exe",
  "exe": "TUNG Melee.exe",
  "news": "Real tournament rules. Melee strikes and bans, bold new menus",
  "packs": [
