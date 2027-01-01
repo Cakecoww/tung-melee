@@ -19,7 +19,7 @@ One of you presses **Make a room** and sends the 8-letter code. Everyone else ty
 - **One on one**
 - **Free for all**: up to four at once. Computers can fill the empty places.
 - **King of the Hill**: up to 16 people. The winner stays on, the rest wait in line and watch.
-- **Competitive**: rock paper scissors, stage strikes and bans, best of 3 or 5.
+- **Competitive**: Melee tournament rules. Rock paper scissors, stage strikes and bans, best of 3 or 5. The game explains it all under **How it works**.
 
 Everyone needs the same version. Everyone connects directly to whoever made the room, so that person and each guest could see each other's internet address.
 
