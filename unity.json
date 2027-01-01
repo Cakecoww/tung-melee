@@ -1,9 +1,9 @@
 {
- "version": "0.20.0",
+ "version": "0.22.0",
  "shell": 2,
  "full": "https://github.com/cakecoww/tung-melee/raw/main/TUNG-Melee-Launcher.exe",
  "exe": "TUNG Melee.exe",
- "news": "The fighters are reborn. Seven new bodies, and Ms. Echo blows up",
+ "news": "Level 9 fights for real. It gimps you and takes the ledge. Plus new tutorials and replays",
  "packs": [
   {
    "file": "engine.zip",
@@ -12,8 +12,8 @@
   },
   {
    "file": "game.zip",
-   "sha256": "3cd58c03e5271a88e709842416cb307fff09f9f8af793aad0c110e75ee40048b",
-   "size": 14681951
+   "sha256": "5a3458cc6e080131df6f2677aeaac9ed9792c1221e2e71e26290c08c96599ce2",
+   "size": 14709241
   }
  ],
  "look": {
